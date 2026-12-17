@@ -1,0 +1,43 @@
+# Winter Fun - Christmas activities. No restart needed for most changes: /reload confirm is NOT needed, edits are read when used.
+
+presents:
+  # what a Christmas Present can contain (ITEM:amount)
+  gifts: [DIAMOND:3, COOKIE:16, GOLDEN_APPLE:2, EMERALD:8, EXPERIENCE_BOTTLE:16, IRON_INGOT:16, CAKE:1, FIREWORK_ROCKET:16, NAME_TAG:1, ENCHANTED_GOLDEN_APPLE:1]
+
+snowfight:
+  radius: 20            # arena size around the spot set with /snowfight setarena
+  points-to-win: 10
+  knockback: 0.9
+
+santa:
+  enabled: true
+  hour: 18              # Santa flies over every day at this hour (server time)
+  presents: 24          # presents he drops
+  seconds: 30           # how long the flight takes
+  height: 28            # blocks above the ground
+  length: 160           # how far he flies
+
+secret-santa:
+  day: 25               # December 25: gifts are handed out
+
+ice-race:
+  gate-radius: 5        # how close you must drive to a checkpoint
+
+candy-canes:
+  enabled: true
+  per-day: 8
+  radius: 120           # hidden within this many blocks of spawn
+  presents-for-all: 2
+
+tour:
+  for-new-players: true
+  seconds-per-stop: 6
+
+farms: {}               # made with /farm set <name>
+
+backup:
+  enabled: true
+  hour: 5               # every day at 5 in the morning
+  keep: 7               # newest backups kept; older ones are deleted
+  folder: backups       # inside the server folder
+  compression: 3        # 0 = fastest, 9 = smallest

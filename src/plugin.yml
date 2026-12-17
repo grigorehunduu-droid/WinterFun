@@ -1,0 +1,41 @@
+name: WinterFun
+version: 1.0.0
+main: winter.fun.WinterFun
+api-version: '26.2'
+description: Christmas fun - snowball fights, Santa's sleigh, Secret Santa, ice races, candy canes, pets, tour, shops, farms, backups.
+commands:
+  snowfight:
+    description: Snowball fight arena
+    usage: /snowfight [join|leave|top|setarena]
+    aliases: [sf]
+  santa:
+    description: Santa's daily sleigh
+    usage: /santa [now|sethere]
+  secretsanta:
+    description: Secret Santa gift swap
+    usage: /secretsanta [give|status|deal]
+    aliases: [ss]
+  icerace:
+    description: Ice boat race
+    usage: /icerace [go|stop|top|setstart|addcheck|clearchecks|setfinish]
+    aliases: [race]
+  candy:
+    description: Daily candy cane hunt
+    usage: /candy
+    aliases: [candycane, quest]
+  pet:
+    description: Your snow golem pet
+    usage: /pet [name]
+  tour:
+    description: Welcome tour
+    usage: /tour [add <text>|clear]
+  farm:
+    description: Keep farms loaded or let them go
+    usage: /farm [on|off|list|set <name> [radius]|remove <name>]
+  backup:
+    description: World backups
+    usage: /backup [now]
+permissions:
+  winterfun.admin:
+    description: Set up arenas, races, tours, farms, backups; call Santa
+    default: op
