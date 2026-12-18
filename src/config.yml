@@ -41,3 +41,8 @@ backup:
   keep: 7               # newest backups kept; older ones are deleted
   folder: backups       # inside the server folder
   compression: 3        # 0 = fastest, 9 = smallest
+
+new-year:
+  enabled: true         # countdown at 23:59:50 on December 31, then fireworks + a present for everyone online
+  show-seconds: 60
+  at-players: true      # fireworks around every player too, not only over spawn

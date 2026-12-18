@@ -35,6 +35,13 @@ commands:
   backup:
     description: World backups
     usage: /backup [now]
+  newyear:
+    description: Time until the New Year (fireworks at midnight on Dec 31)
+    usage: /newyear [test]
+  wrap:
+    description: Wrap the item in your hand as a gift
+    usage: /wrap [player]
+    aliases: [gift]
 permissions:
   winterfun.admin:
     description: Set up arenas, races, tours, farms, backups; call Santa

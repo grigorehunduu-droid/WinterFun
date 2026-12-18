@@ -13,6 +13,8 @@ Christmas activities for a Paper 26.2 server, all in one plugin.
 | `/tour` | Welcome tour for new players (spectator fly-through). Admin: `/tour add <text>`, `/tour clear` |
 | Chest shops | Sign on a chest: `[shop]` / amount / price (e.g. `2 diamond`). Buyers right-click the sign |
 | `/farm on\|off\|list\|set <name> [r]\|remove` | Keep a farm's chunks loaded, or let them go (admin) |
+| `/wrap [player]` | Wrap the item in your hand as a gift ("From: you"), optionally only for one player |
+| `/newyear` | Countdown + fireworks show + a present for everyone at midnight on Dec 31. Admin: `/newyear test` |
 | `/backup [now]` | Zips the whole world every day (05:00 by default), keeps the newest 7 (admin) |
 
 Permission for admin parts: `winterfun.admin` (op by default). Settings are in `config.yml`.

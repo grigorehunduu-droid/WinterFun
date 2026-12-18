@@ -53,6 +53,8 @@ public final class WinterFun extends JavaPlugin implements Listener {
         new Shops(this);
         new Farms(this);
         new Backups(this);
+        new NewYear(this);
+        new Wrap(this);
         getLogger().info("Winter fun is ready.");
     }
 
